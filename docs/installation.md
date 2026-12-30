@@ -1,3 +1,0 @@
-# Installation
-
-Obtaining the scripts.

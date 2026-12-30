@@ -52,69 +52,16 @@ While `invoke-bsod` focuses specifically on **PowerShell and Windows crash exper
 
 ---
 
----
+## 📁 Contents
 
-## 📁 Project Files
+| File | Language | What it does |
+| --- | --- | --- |
+| `crash.sh` | Shell | Floods the screen with dialog boxes |
+| `forkbomb.sh` | Shell | Fork bomb — locks the machine until reset |
+| `hack.sh` | Shell | Fake "being hacked" alert loop |
+| `kernel panic.sh` | Shell | Triggers a real kernel panic (needs sudo) |
+| `shutoff.sh` | Shell | Reboots the machine |
+| `virus.vbs` | VBScript | Infinite virus-warning popups |
 
-```text
-deadly-scripts/
-├── .editorconfig
-├── .gitattributes
-├── .github/
-│   ├── CODEOWNERS
-│   ├── CONTRIBUTING.md
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── bug_report.yml
-│   │   ├── config.yml
-│   │   ├── feature_request.yml
-│   │   └── question.yml
-│   ├── PULL_REQUEST_TEMPLATE.md
-│   ├── release.yml
-│   └── workflows/
-│       ├── ci.yml
-│       ├── links.yml
-│       ├── markdown-lint.yml
-│       ├── release.yml
-│       └── security.yml
-├── .gitignore
-├── .markdownlint-cli2.jsonc
-├── .shellcheckrc
-├── CHANGELOG.md
-├── CITATION.cff
-├── CODE_OF_CONDUCT.md
-├── COMPATIBILITY.md
-├── CONTRIBUTING.md
-├── crash.sh
-├── docs/
-│   ├── adr/
-│   │   └── README.md
-│   ├── architecture.md
-│   ├── configuration.md
-│   ├── dependencies.md
-│   ├── development.md
-│   ├── faq.md
-│   ├── index.md
-│   ├── installation.md
-│   ├── permissions.md
-│   ├── platform-compatibility.md
-│   ├── prerequisites.md
-│   ├── releasing.md
-│   ├── safety-and-limitations.md
-│   ├── script-index.md
-│   ├── scripts/
-│   │   └── README.md
-│   ├── testing.md
-│   ├── third-party-dependencies.md
-│   ├── troubleshooting.md
-│   └── usage.md
-├── forkbomb.sh
-├── hack.sh
-├── LICENSE
-├── README.md
-├── SECURITY.md
-├── shutoff.sh
-├── SUPPORT.md
-├── THIRD_PARTY_NOTICES.md
-└── virus.vbs
-```
-
+Read [docs/safety-and-limitations.md](docs/safety-and-limitations.md) before
+running anything — it says exactly what each script does and how to undo it.
